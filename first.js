@@ -1,2 +1,36 @@
-let a = "Hello Ahmed MERN Stack Developer";
-console.log(a);
+// let a = "Hello Ahmed MERN Stack Developer";
+// console.log(a);
+
+// let a1 = 1;
+// let b1 = 2;
+// console.log(a1 + b1);
+// console.log(a1 * b1);
+// console.log(a1 - b1);
+// console.log(a1 / b1);
+// console.log(a1 % b1);
+
+let s = 2;
+let t = 3;
+console.log(s == t);
+console.log(s != t);
+console.log(s > t);
+console.log(s < t);
+console.log(s >= t);
+console.log(s <= t);
+console.log(s === t);
+console.log(s !== t);
+console.log(s && t);
+console.log(s || t);
+console.log(!s);
+console.log(!t);
+console.log(s ?? t);
+console.log(s ** t);
+console.log(s << t);
+console.log(s >> t);
+console.log(s >>> t);
+console.log(s & t);
+console.log(s | t);
+console.log(s ^ t);
+console.log(s in t);
+console.log(s instanceof t);
+console.log(s.toString());
