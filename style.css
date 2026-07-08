@@ -1,0 +1,81 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#ffffff;
+}
+
+.container{
+
+    width:350px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    box-shadow:0 0 10px gray;
+}
+
+h1{
+
+    margin-bottom:20px;
+}
+
+input{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-bottom:15px;
+
+    font-size:18px;
+}
+
+button{
+
+    padding:10px 25px;
+
+    border:none;
+
+    background:blue;
+
+    color:white;
+
+    cursor:pointer;
+
+    border-radius:5px;
+
+    font-size:18px;
+}
+
+button:hover{
+
+    background:darkblue;
+}
+
+.weather{
+
+    margin-top:20px;
+}
+
+.weather h3{
+
+    margin-top:10px;
+}
